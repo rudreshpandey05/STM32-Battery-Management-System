@@ -23,3 +23,35 @@ This firmware is built around the **STM32 Microcontroller** utilizing the Hardwa
 * Implement State-of-Charge (SoC) estimation algorithms (Coulomb Counting).
 * Add active or passive cell balancing circuitry control.
 * Integrate CAN-Bus or UART telemetry transmission for remote data logging.
+
+# STM32 Based Battery Management System
+
+## Description
+Designed a Battery Management System using STM32F401RE in KiCad.
+
+## Features
+- Battery Voltage Monitoring
+- Current Monitoring (ACS712)
+- Temperature Monitoring (LM35)
+- Gas Detection (MQ2)
+- I2C Interface
+- Buzzer Alarm
+- LED Status Indication
+- SWD Programming
+
+## Software
+- KiCad 10
+- STM32CubeIDE
+
+## Hardware
+- STM32F401RE
+- LM35
+- ACS712
+- MQ2
+- LEDs
+- Buzzer
+
+## Files
+- Schematic
+- PCB Layout
+  
